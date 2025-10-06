@@ -1,0 +1,459 @@
+@import url('https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;600;700;800&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+:root {
+    --primary-color: #012E58;
+    --secondary-bg-color: #E2E0E0;
+    --light-bg-color: #F3F4F6;
+    --text-muted: #6B7280;
+    --accent-color: red;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Inter", sans-serif;
+}
+
+ul {
+    list-style: none;
+    padding: 0; /* Bootstrap overrides need to be managed */
+}
+
+a {
+    color: var(--primary-color);
+    display: inline-block;
+    text-decoration: none;
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    transition: color 0.3s;
+}
+
+img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.container {
+    max-width: 1400px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.section-padding {
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.navbar-nav li a {
+    font-weight: 600;
+    color: #000;
+}
+
+.navbar-nav li a:hover {
+    color: var(--primary-color);
+}
+
+hr {
+    border: 1px solid var(--secondary-bg-color);
+    margin: 0;
+}
+
+.button a {
+    text-decoration: none;
+    background-color: var(--primary-color);
+    padding: 8px 20px;
+    border-radius: 5px;
+    color: white;
+}
+
+.button a:last-child {
+    background-color: transparent;
+    padding: 0;
+    color: #000;
+}
+
+.hero {
+    background-image: url("../images/hero-section.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 100vh;
+    margin-bottom: 80px;
+    display: flex;
+    align-items: center;
+}
+
+.hero .text h2 {
+    font-size: 50px;
+    font-weight: 700;
+}
+
+.form-group {
+    margin: 20px 0;
+}
+
+.form-control {
+    padding: 15px 20px;
+    border: 1px solid #D1D5DB;
+    border-radius: 5px;
+    font-size: 16px;
+}
+.btn-search, .btn-upload {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 15px 20px;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.resume {
+    background-image: url("../images/resume_up.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+}
+
+.resume .form-group {
+    max-width: 800px;
+    margin: 20px auto;
+}
+
+.upload-box {
+    width: 60%;
+}
+
+.brands figure {
+    max-width: 200px;
+    margin: 0 auto;
+}
+
+.branding .row {
+    margin: 0;
+    width: 100%;
+}
+
+.arrow-button {
+    background-color: var(--light-bg-color);
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    border: 1px solid black;
+    flex-shrink: 0; /* Prevents button from shrinking */
+}
+
+.arrow-button i {
+    font-size: 30px;
+}
+
+.branding .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.job .header-1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.stright {
+    height: 2px;
+    width: 80%;
+    background-color: var(--accent-color);
+}
+
+.job .row {
+    margin: 40px 0 0;
+    text-align: center;
+}
+
+.job .block {
+    background-color: var(--secondary-bg-color);
+    height: auto;
+    padding: 15px; 
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.job h2 {
+    font-size: 35px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+.block p {
+    margin: 0;
+    font-size: 20px;
+    color: var(--primary-color);
+}
+
+#last-block p {
+    color: white;
+}
+
+#last-block {
+    background-color: var(--primary-color);
+}
+
+.text-subheading {
+    text-align: center;
+}
+
+.text-subheading h2 {
+    font-size: 30px;
+    font-weight: 600;
+}
+
+.last-heading a {
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.service .box figure {
+    max-width: 340px;
+}
+
+.text-last {
+    text-align: center;
+    margin-top: 20px;
+}
+
+.text-last h3 {
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.text-last p {
+    font-size: 16px;
+    color: var(--text-muted);
+}
+
+.first-part {
+    margin-bottom: 150px;
+}
+
+.first-part ul {
+    margin-bottom: 30px;
+}
+
+.first-part li {
+    padding: 5px 0;
+}
+
+.first-part a {
+    color: #000;
+    font-size: 16px;
+}
+
+.middle-part h3 {
+    font-size: 22px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.social-icons i {
+    font-size: 24px;
+    margin-right: 15px;
+    cursor: pointer;
+}
+
+.last-part p {
+    margin-top: 30px;
+    color: var(--text-muted);
+    font-size: 14px;
+}
+
+.right-col {
+    display: flex;
+    justify-content: flex-end;
+}
+
+.right {
+    width: 60%;
+    background-color: #e4e7eb;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 10px;
+    padding: 30px 15px;
+}
+
+.right figure {
+    max-width: 250px;
+}
+
+.right .text-last {
+    margin-bottom: 20px;
+}
+/* Large tablets (max-width: 1200px) */
+@media (max-width: 1200px) {
+    .hero {
+        height: auto;
+        padding: 100px 0;
+    }
+
+    .branding .container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .arrow-button {
+        width: 50px;
+        height: 50px;
+    }
+}
+
+/* Tablets (max-width: 992px) */
+@media (max-width: 992px) {
+    .navbar .button {
+        margin-top: 10px;
+        justify-content: center;
+    }
+
+    .hero .text h2 {
+        font-size: 36px;
+    }
+
+    .form-group.d-flex {
+        flex-direction: column;
+        gap: 10px !important;
+    }
+
+    .job .row {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .job .col-12 {
+        margin-bottom: 20px;
+    }
+
+    .right-col {
+        justify-content: center;
+        margin-top: 30px;
+    }
+
+    .right {
+        width: 80%;
+    }
+    
+    .first-part {
+        margin-bottom: 50px;
+    }
+}
+
+/* Mobile (max-width: 768px) */
+@media (max-width: 768px) {
+    .text h2 {
+        font-size: 28px;
+        text-align: center;
+    }
+
+    .text p {
+        text-align: center;
+    }
+
+    .resume .form-group {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .resume .upload-box {
+        width: 100%;
+    }
+
+    .branding .row {
+        justify-content: center;
+        width: 100%;
+    }
+    
+    .branding figure {
+        margin: 0 auto;
+    }
+
+    .job h2 {
+        font-size: 26px;
+    }
+
+    footer .first-part .row {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    
+    .first-part ul {
+        margin-bottom: 10px;
+    }
+
+    .text-subheading h2, .last-heading a {
+        font-size: 24px;
+    }
+
+    .text {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .middle-part h3 {
+        text-align: center;
+    }
+
+    .social-icons {
+        text-align: center;
+    }
+
+    .right {
+        width: 100%;
+    }
+}
+
+/* Extra small devices (max-width: 576px) */
+@media (max-width: 576px) {
+    .button {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .hero {
+        padding: 60px 0;
+    }
+
+    .arrow-button {
+        width: 40px;
+        height: 40px;
+    }
+
+    .job .block {
+        width: 100%;
+    }
+
+    .text-last h3 {
+        font-size: 18px;
+    }
+
+    .text-last p {
+        font-size: 14px;
+    }
+}

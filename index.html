@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Job Portal</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container">
+                <a class="navbar-brand" href="#"><img src="./images/logo.png" alt="Job Portal Logo">
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                    data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                    aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#">Jobs</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Upload Resume</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Companies
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#">Services</a>
+                        </li>
+                    </ul>
+                    <div class="button d-flex align-items-center gap-4">
+                        <a href="#">Log In</a>
+                        <a href="#">Register</a>
+                        <a href="#" aria-label="Notifications"><i class="fa-thin fa-bell"></i></a>
+
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero section-padding">
+            <div class="container">
+                <div class="form-container">
+                    <div class="text">
+                        <h2>Find your dream job now</h2>
+                        <p>Explore 10 Laks + job</p>
+                    </div>
+                    <form action="">
+                        <div class="form-group mb-3">
+                            <input type="text" name="location" id="location" placeholder="Enter Location" class="form-control" aria-label="Enter Job Location">
+                        </div>
+                        <div class="form-group d-flex gap-2">
+                            <input type="text" name="skills" id="skills" placeholder="Enter Skills / Companies" class="form-control">
+                            <input type="text" name="experience" id="experience" placeholder="Experience" class="form-control">
+                            <input type="submit" value="Search" class="btn-search">
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+        <section class="resume section-padding">
+            <div class="container">
+                <div class="box-container">
+                    <h3>Upload Your Resume</h3>
+                    <div class="form-group d-flex justify-content-center">
+                        <input type="text" name="resume-file" id="resume-file" placeholder="Upload resume (500 kB - 2 MB)" class="upload-box form-control">
+                        <input type="submit" value="Upload" class="btn-upload">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="branding section-padding">
+            <div class="container">
+                <div class="arrow-button">
+                    <i class="ri-arrow-left-s-line"></i>
+                </div>
+                <div class="brands">
+                    <div class="row g-3">
+                        <figure class="col-6 col-md-3">
+                            <img src="./images/comp_1.png" alt="Company 1 Logo">
+                        </figure>
+                        <figure class="col-6 col-md-3">
+                            <img src="./images/comp_2.png" alt="Company 2 Logo">
+                        </figure>
+                        <figure class="col-6 col-md-3">
+                            <img src="./images/comp_3.png" alt="Company 3 Logo">
+                        </figure>
+                        <figure class="col-6 col-md-3">
+                            <img src="./images/comp_4.png" alt="Company 4 Logo">
+                        </figure>
+                    </div>
+                    <div class="row g-3 mt-3">
+                        <figure class="col-6 col-md-3">
+                            <img src="./images/comp_5.png" alt="Company 5 Logo">
+                        </figure>
+                        <figure class="col-6 col-md-3">
+                            <img src="./images/comp_6.png" alt="Company 6 Logo">
+                        </figure>
+                        <figure class="col-6 col-md-3">
+                            <img src="./images/comp_7.png" alt="Company 7 Logo">
+                        </figure>
+                        <figure class="col-6 col-md-3">
+                            <img src="./images/comp_8.png" alt="Company 8 Logo">
+                        </figure>
+                    </div>
+                </div>
+                <div class="arrow-button">
+                    <i class="ri-arrow-right-s-line"></i>
+                </div>
+            </div>
+        </section>
+        <section class="job section-padding">
+            <div class="container">
+                <div class="header-1">
+                    <h2>Top Jobs</h2>
+                    <div class="stright"></div>
+                </div>
+                <div class="row justify-content-center">
+                    <div class="col-12 col-md-4 d-flex flex-column gap-3">
+                        <div class="block">
+                            <p>Freshers</p>
+                        </div>
+                        <div class="block">
+                            <p>IT</p>
+                        </div>
+                        <div class="block">
+                            <p>Java</p>
+                        </div>
+                        <div class="block">
+                            <p>HR Executive</p>
+                        </div>
+                        <div class="block">
+                            <p>Manual Testing</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 d-flex flex-column gap-3">
+                        <div class="block">
+                            <p>Work From Home</p>
+                        </div>
+                        <div class="block">
+                            <p>Software Engineer</p>
+                        </div>
+                        <div class="block">
+                            <p>Digital Marketing</p>
+                        </div>
+                        <div class="block">
+                            <p>Sales</p>
+                        </div>
+                        <div class="block">
+                            <p>Accounting</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 d-flex flex-column gap-3">
+                        <div class="block">
+                            <p>Business Analyst</p>
+                        </div>
+                        <div class="block">
+                            <p>Data Analyst</p>
+                        </div>
+                        <div class="block">
+                            <p>Digital Marketing</p>
+                        </div>
+                        <div class="block" id="last-block">
+                            <p>More (31)</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="service section-padding">
+            <div class="container">
+                <div class="text d-flex justify-content-between align-items-center">
+                    <div class="text-subheading">
+                        <h2>Our Services</h2>
+                    </div>
+                    <div class="last-heading">
+                        <a href="#">View More</a>
+                    </div>
+                </div>
+                <div class="row mt-4">
+                    <div class="col-12 col-lg-4 box">
+                        <figure>
+                            <img src="./images/Service-1.png" alt="Beware Scammer image">
+                        </figure>
+                        <div class="text-last">
+                            <h3>Beware Scammer</h3>
+                            <p>We Don't Charge Any Money For Job Offer </p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4 box">
+                        <figure>
+                            <img src="./images/Service-2.png" alt="Give Your Job Hunt A Boost image">
+                        </figure>
+                        <div class="text-last">
+                            <h3>Give Your Job Hunt A Boost</h3>
+                            <p>Try Out Founded Career service </p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-lg-4 box">
+                        <figure>
+                            <img src="./images/Service-3.png" alt="Create Job Alerts image">
+                        </figure>
+                        <div class="text-last">
+                            <h3>Create Job Alerts</h3>
+                            <p>Get Email on Job News</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <hr>
+    <footer class="section-padding">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 col-lg-6">
+                    <div class="first-part">
+                        <div class="row">
+                            <div class="col-12 col-md-4">
+                                <ul>
+                                    <li><a href="#">About Us</a></li>
+                                    <li><a href="#">Career</a></li>
+                                    <li><a href="#">Employer Home</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <ul>
+                                    <li><a href="#">Help Center</a></li>
+                                    <li><a href="#">Notice</a></li>
+                                    <li><a href="#">Report</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <ul>
+                                    <li><a href="#">Privacy Policy</a></li>
+                                    <li><a href="#">Terms and Conditions</a></li>
+                                    <li><a href="#">Fraud Alert</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="middle-part">
+                        <h3>Connect With Us</h3>
+                        <div class="social-icons">
+                            <i class="fa-brands fa-facebook-f"></i>
+                            <i class="fa-brands fa-twitter"></i>
+                            <i class="fa-brands fa-linkedin-in"></i>
+                            <i class="fa-brands fa-instagram"></i>
+                        </div>
+                        <div class="last-part">
+                            <p>© 2023 Job Portal. All rights reserved.</p>
+                        </div>
+                    </div>
+
+                </div>
+                <div class="col-12 col-lg-6 right-col">
+                    <div class="right">
+                        <div class="text-last">
+                            <h4>Download App</h4>
+                            <p>Get Real Time Job Update On Our App</p>
+                        </div>
+                        <figure>
+                            <img src="./images/store_pic.png" alt="App Store and Play Store download images">
+                        </figure>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+        integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+        crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.min.js"
+        integrity="sha384-G/EV+4j2dNv+tEPo3++6LCgdCROaejBqfUeNjuKAiuXbjrxilcCdDz6ZAVfHWe1Y"
+        crossorigin="anonymous"></script>
+</body>
+
+</html>
